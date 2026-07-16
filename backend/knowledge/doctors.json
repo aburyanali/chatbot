@@ -1,0 +1,12 @@
+{
+  "doctors": [
+    {
+      "name": "PLACEHOLDER: Doctor name",
+      "department": "PLACEHOLDER: Department",
+      "specialization": "PLACEHOLDER: Specialization",
+      "availability": "PLACEHOLDER: Availability",
+      "consultation_fee": "PLACEHOLDER: Fee if public",
+      "appointment_required": "PLACEHOLDER: Yes or no"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "services": [
+    {
+      "name": "PLACEHOLDER: Service name",
+      "department": "PLACEHOLDER: Department",
+      "description": "PLACEHOLDER: Official service description",
+      "availability": "PLACEHOLDER: Availability",
+      "notes": "PLACEHOLDER: Patient-facing notes"
+    }
+  ],
+  "treatments": [
+    {
+      "name": "PLACEHOLDER: Treatment name",
+      "description": "PLACEHOLDER: Treatment description",
+      "department": "PLACEHOLDER: Department"
+    }
+  ]
+}

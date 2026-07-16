@@ -1,0 +1,13 @@
+{
+  "working_days": "PLACEHOLDER: Add working days",
+  "clinic_timings": "PLACEHOLDER: Add regular clinic timings",
+  "holiday_timings": "PLACEHOLDER: Add holiday timings",
+  "doctor_schedules": [
+    {
+      "doctor_name": "PLACEHOLDER: Doctor name",
+      "days": "PLACEHOLDER: Available days",
+      "hours": "PLACEHOLDER: Available hours",
+      "notes": "PLACEHOLDER: Schedule notes"
+    }
+  ]
+}

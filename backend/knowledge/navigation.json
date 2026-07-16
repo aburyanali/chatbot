@@ -1,0 +1,10 @@
+{
+  "website_navigation": [
+    {
+      "label": "PLACEHOLDER: Page label",
+      "url": "PLACEHOLDER: Page URL",
+      "description": "PLACEHOLDER: What users can find on this page"
+    }
+  ],
+  "appointment_information": "PLACEHOLDER: Add where users should go for appointment information"
+}

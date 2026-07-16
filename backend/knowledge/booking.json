@@ -1,0 +1,128 @@
+{
+  "departments": [
+    {
+      "id": "general-medicine",
+      "name": "General Medicine",
+      "description": "Primary care consultations for common health concerns."
+    },
+    {
+      "id": "cardiology",
+      "name": "Cardiology",
+      "description": "Heart health consultations and follow-ups."
+    },
+    {
+      "id": "dermatology",
+      "name": "Dermatology",
+      "description": "Skin, hair, nail, allergy, and rash consultations."
+    },
+    {
+      "id": "pediatrics",
+      "name": "Pediatrics",
+      "description": "Child health consultations and pediatric care."
+    }
+  ],
+  "doctors": [
+    {
+      "id": "dr-priya-sharma",
+      "name": "Dr. Priya Sharma",
+      "departmentId": "dermatology",
+      "specialization": "Dermatologist",
+      "experience": "9 years",
+      "location": "Good Life Clinic, Main Consultation Wing"
+    },
+    {
+      "id": "dr-rahul-singh",
+      "name": "Dr. Rahul Singh",
+      "departmentId": "dermatology",
+      "specialization": "Dermatologist",
+      "experience": "11 years",
+      "location": "Good Life Clinic, Main Consultation Wing"
+    },
+    {
+      "id": "dr-anita-menon",
+      "name": "Dr. Anita Menon",
+      "departmentId": "general-medicine",
+      "specialization": "General Physician",
+      "experience": "12 years",
+      "location": "Good Life Clinic, Room 2"
+    },
+    {
+      "id": "dr-vikram-rao",
+      "name": "Dr. Vikram Rao",
+      "departmentId": "cardiology",
+      "specialization": "Cardiologist",
+      "experience": "14 years",
+      "location": "Good Life Clinic, Cardiology Wing"
+    },
+    {
+      "id": "dr-meera-nair",
+      "name": "Dr. Meera Nair",
+      "departmentId": "pediatrics",
+      "specialization": "Pediatrician",
+      "experience": "10 years",
+      "location": "Good Life Clinic, Pediatric Room"
+    }
+  ],
+  "availability": [
+    {
+      "doctorId": "dr-priya-sharma",
+      "date": "2026-06-30",
+      "slots": [
+        { "time": "09:00 AM", "available": true },
+        { "time": "10:00 AM", "available": false },
+        { "time": "11:30 AM", "available": true },
+        { "time": "02:00 PM", "available": true }
+      ]
+    },
+    {
+      "doctorId": "dr-rahul-singh",
+      "date": "2026-06-30",
+      "slots": [
+        { "time": "09:00 AM", "available": true },
+        { "time": "10:00 AM", "available": false },
+        { "time": "11:30 AM", "available": true },
+        { "time": "02:00 PM", "available": true }
+      ]
+    },
+    {
+      "doctorId": "dr-rahul-singh",
+      "date": "2026-07-01",
+      "slots": [
+        { "time": "09:30 AM", "available": true },
+        { "time": "12:00 PM", "available": true },
+        { "time": "03:30 PM", "available": true }
+      ]
+    },
+    {
+      "doctorId": "dr-anita-menon",
+      "date": "2026-06-30",
+      "slots": [
+        { "time": "08:30 AM", "available": true },
+        { "time": "10:30 AM", "available": true },
+        { "time": "04:00 PM", "available": false }
+      ]
+    },
+    {
+      "doctorId": "dr-vikram-rao",
+      "date": "2026-07-01",
+      "slots": [
+        { "time": "10:00 AM", "available": true },
+        { "time": "01:00 PM", "available": true }
+      ]
+    },
+    {
+      "doctorId": "dr-meera-nair",
+      "date": "2026-06-30",
+      "slots": [
+        { "time": "09:00 AM", "available": true },
+        { "time": "01:30 PM", "available": true }
+      ]
+    }
+  ],
+  "clinic": {
+    "name": "Good Life Clinic",
+    "address": "PLACEHOLDER: Add full clinic address",
+    "phone": "PLACEHOLDER: Add clinic phone number",
+    "logoText": "GLC"
+  }
+}

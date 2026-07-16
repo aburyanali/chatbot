@@ -1,0 +1,9 @@
+{
+  "departments": [
+    {
+      "name": "PLACEHOLDER: Department name",
+      "description": "PLACEHOLDER: Department description",
+      "services": ["PLACEHOLDER: Service name"]
+    }
+  ]
+}
